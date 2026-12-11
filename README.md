@@ -87,3 +87,30 @@ python decorator.py
 
 - Python 3.8+
 - `reduce` 需从 `functools` 导入
+
+## Python 程序设计 面向对象（OOP）实验
+
+| 文件 | 任务说明 |
+| --- | --- |
+| `oop_lab/task1_student.py` | 任务1：定义 Student 类（姓名、学号、成绩列表），实现成绩录入、平均分计算、等级评定，并创建对象测试。 |
+| `oop_lab/task2_inheritance.py` | 任务2：父类 Person 与子类 Student、Teacher，演示继承（`super()` 复用初始化）与方法重写。 |
+| `oop_lab/task3_polymorphism.py` | 任务3：Animal 父类与 Dog、Cat、Bird 子类，重写同名 `speak()` 方法，通过统一接口观察多态表现。 |
+| `oop_lab/task4_special_methods.py` | 任务4：ScoreBook 类实现 `__str__()`、`__len__()` 与 `__add__()` 运算符重载（两个成绩簿合并）。 |
+| `oop_lab/task5_grade_management.py` | 任务5：综合学生成绩管理系统，支持添加 / 删除 / 查找学生、录入成绩、排名统计与报表输出，含命令行交互菜单。 |
+
+### 运行方式
+
+```bash
+cd oop_lab
+python main.py
+```
+
+也可以单独运行某个任务模块：
+
+```bash
+python task1_student.py
+python task2_inheritance.py
+python task3_polymorphism.py
+python task4_special_methods.py
+python task5_grade_management.py
+```
